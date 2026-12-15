@@ -197,6 +197,7 @@ Organized for reference and study.
 
 - 🧪 [Extracting Training Data from LLMs](https://arxiv.org/abs/2012.07805) [arXiv:2012.07805] — Shows vulnerability to training data leakage.
 - 🧪 [Quantifying Memorization Across Neural LMs](https://arxiv.org/abs/2202.07646) [arXiv:2202.07646] — Quantifies memorization across model scales.
+- 🧪 [The Interlocutor Effect: Why LLMs Leak More Personal Data to Agents Than Humans](https://arxiv.org/abs/2606.09844) [EuroS&PW 2026] — LLMs disclose more personal data to agent-framed than human-framed recipients (3,464 interactions, 222 scenarios; up to +23 pp PII leakage). DOI: [10.1109/eurospw72509.2026.00008](https://doi.org/10.1109/eurospw72509.2026.00008); code: [yagobski/interlocutor-effect](https://github.com/yagobski/interlocutor-effect).
 
 ---
 
