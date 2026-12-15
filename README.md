@@ -112,7 +112,7 @@ Organized for reference and study.
 - [Sleeper Agents: Training Deceptive LLMs](https://arxiv.org/abs/2401.05566) [arXiv:2401.05566] — Demonstrates that deceptive behaviors can persist even after extensive fine-tuning.
 - [Measuring Faithfulness in Chain-of-Thought Reasoning](https://arxiv.org/abs/2307.13702v1) [arXiv:2307.13702v1] — Proposes formal metrics for evaluating reasoning faithfulness.
 - [How Effective is Constitutional AI in Small LLMs?](https://arxiv.org/abs/2503.17365) [arXiv:2503.17365] — Tests the scalability and effectiveness of Anthropic’s Constitutional AI in smaller models.
-- [Beyond Refusal Patterns: Safe-Role Internalization for Robust and Generalizable LLM Safety Alignment](https://arxiv.org/abs/2610.07023) [arXiv:2610.07023] — Studies whether supervised safe-role fine-tuning improves jailbreak resistance without increasing refusals on benign prompts.
+- [Beyond Refusal Patterns: Safe-Role Internalization for Robust and Generalizable LLM Safety Alignment](https://arxiv.org/abs/2610.07023) [arXiv:2610.07023] — Supervised Safe-Role Fine-Tuning (SSRFT) trains models on role-consistent answers and evaluates both resistance to unseen jailbreaks and over-refusal on benign requests.
 - [Explicit Vulnerability Generation with LLMs](https://arxiv.org/abs/2507.10054) [arXiv:2507.10054] — Examines how LLMs can produce insecure code when prompted adversarially.
 - [Model Spec vs. Model Behavior](https://alignment.anthropic.com/2025/stress-testing-model-specs/) [Report / Anthropic, 2025] — Explores discrepancies between formal model specifications and emergent behaviors.
   
